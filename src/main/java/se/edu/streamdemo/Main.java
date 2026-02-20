@@ -25,7 +25,7 @@ public class Main {
 
 
         System.out.println("Total number of deadlines: " + countDeadlines(tasksData));
-        System.out.println("Total nnumber of deadlines:" + countDeadlineUsingStreams(tasksData));
+        System.out.println("Total number of deadlines:" + countDeadlineUsingStreams(tasksData));
 
     }
 
